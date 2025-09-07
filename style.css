@@ -1,0 +1,32 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+.carousel-inner img {
+  height: 400px;       /* jitni chhoti chahiye utni likh lo */
+  object-fit: cover;   /* image crop ho kar bhi fit hogi */
+}
+.card-img-top{
+    height: 200px;
+    object-fit: cover;
+}
+.card-text{
+    margin-top: 10px ;
+    margin-left: 10px ;
+}
+.img-fluid{
+    margin-top: 20px;
+    width: 150%;
+    height: 400px;
+    object-fit: cover;
+}
+h2{
+    height: 50px;
+    object-fit: cover;
+}
+.card-header{
+    height: 150px;
+    object-fit: cover;
+}
